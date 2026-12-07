@@ -1,0 +1,1359 @@
+{
+ "questions": [
+  {
+   "type": "emoji",
+   "difficulty": "easy",
+   "display": "🤠🧸🚀",
+   "question": "Which movie is this?",
+   "options": [
+    "Toy Story",
+    "Cars",
+    "Monsters, Inc.",
+    "Cowboy Teddy Rocket"
+   ],
+   "answer": 0,
+   "id": 100
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "🐀👨‍🍳🍝",
+   "question": "Which movie is this?",
+   "options": [
+    "Ratatouille",
+    "Stuart Little",
+    "Zootopia",
+    "Mouse Hunt"
+   ],
+   "answer": 0,
+   "id": 101
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "🤖🌱🗑️",
+   "question": "Which movie is this?",
+   "options": [
+    "WALL-E",
+    "Big Hero 6",
+    "Iron Giant",
+    "Trash Boy 3000"
+   ],
+   "answer": 0,
+   "id": 102
+  },
+  {
+   "type": "emoji",
+   "difficulty": "easy",
+   "display": "🏠🎈👴",
+   "question": "Which movie is this?",
+   "options": [
+    "Up",
+    "Coco",
+    "Home Alone",
+    "Balloon Man"
+   ],
+   "answer": 0,
+   "id": 103
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "👻🚫📞",
+   "question": "Which movie is this?",
+   "options": [
+    "Ghostbusters",
+    "Casper",
+    "Scary Movie",
+    "Ghost Call Center"
+   ],
+   "answer": 0,
+   "id": 104
+  },
+  {
+   "type": "emoji",
+   "difficulty": "easy",
+   "display": "🦖🏝️🧬",
+   "question": "Which movie is this?",
+   "options": [
+    "Jurassic Park",
+    "Godzilla",
+    "King Kong",
+    "Dino Farm"
+   ],
+   "answer": 0,
+   "id": 105
+  },
+  {
+   "type": "emoji",
+   "difficulty": "easy",
+   "display": "⚡🔨🌩️",
+   "question": "Which movie is this?",
+   "options": [
+    "Thor",
+    "Black Panther",
+    "Hulk",
+    "Hammer Time"
+   ],
+   "answer": 0,
+   "id": 106
+  },
+  {
+   "type": "emoji",
+   "difficulty": "easy",
+   "display": "🛡️⭐🇺🇸",
+   "question": "Which movie is this?",
+   "options": [
+    "Captain America",
+    "Iron Man",
+    "Superman",
+    "Shield Man"
+   ],
+   "answer": 0,
+   "id": 107
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "🐸👸💋",
+   "question": "Which movie is this?",
+   "options": [
+    "The Princess and the Frog",
+    "Shrek",
+    "Tangled",
+    "Frog Prince 2"
+   ],
+   "answer": 0,
+   "id": 108
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "🦍🏙️🗼",
+   "question": "Which movie is this?",
+   "options": [
+    "King Kong",
+    "Planet of the Apes",
+    "Tarzan",
+    "Gorilla in the City"
+   ],
+   "answer": 0,
+   "id": 109
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "🏴‍☠️🚢🦜",
+   "question": "Which movie is this?",
+   "options": [
+    "Pirates of the Caribbean",
+    "Treasure Island",
+    "Peter Pan",
+    "Sea of Parrots"
+   ],
+   "answer": 0,
+   "id": 110
+  },
+  {
+   "type": "emoji",
+   "difficulty": "easy",
+   "display": "🧙‍♂️⚡🏰",
+   "question": "Which movie is this?",
+   "options": [
+    "Harry Potter",
+    "The Hobbit",
+    "Merlin",
+    "Wizard School Drama"
+   ],
+   "answer": 0,
+   "id": 111
+  },
+  {
+   "type": "emoji",
+   "difficulty": "easy",
+   "display": "🚗⚡🏁",
+   "question": "Which movie is this?",
+   "options": [
+    "Cars",
+    "Fast & Furious",
+    "Speed Racer",
+    "Lightning Bolt Taxi"
+   ],
+   "answer": 0,
+   "id": 112
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "🌊👧🐔",
+   "question": "Which movie is this?",
+   "options": [
+    "Moana",
+    "Frozen",
+    "Brave",
+    "Chicken Girl in Water"
+   ],
+   "answer": 0,
+   "id": 113
+  },
+  {
+   "type": "emoji",
+   "difficulty": "easy",
+   "display": "👹🟢🐴",
+   "question": "Which movie is this?",
+   "options": [
+    "Shrek",
+    "Monsters, Inc.",
+    "Madagascar",
+    "Green Man's Horse"
+   ],
+   "answer": 0,
+   "id": 114
+  },
+  {
+   "type": "emoji",
+   "difficulty": "hard",
+   "display": "🕶️💊🔴",
+   "question": "Which movie is this?",
+   "options": [
+    "The Matrix",
+    "Men in Black",
+    "Inception",
+    "Red Pill Pharmacy"
+   ],
+   "answer": 0,
+   "id": 115
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "😊😢😡🧠",
+   "question": "Which movie is this?",
+   "options": [
+    "Inside Out",
+    "Big Hero 6",
+    "Zootopia",
+    "Brain Gym"
+   ],
+   "answer": 0,
+   "id": 116
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "🐜🦸‍♂️",
+   "question": "Which movie is this?",
+   "options": [
+    "Ant-Man",
+    "Spider-Man",
+    "A Bug's Life",
+    "Tiny Dave"
+   ],
+   "answer": 0,
+   "id": 117
+  },
+  {
+   "type": "emoji",
+   "difficulty": "hard",
+   "display": "🌌🦝🌳🚀",
+   "question": "Which movie is this?",
+   "options": [
+    "Guardians of the Galaxy",
+    "Star Wars",
+    "Interstellar",
+    "Rocket Raccoon & Tree Show"
+   ],
+   "answer": 0,
+   "id": 118
+  },
+  {
+   "type": "emoji",
+   "difficulty": "hard",
+   "display": "👽🚲🌕",
+   "question": "Which movie is this?",
+   "options": [
+    "E.T. the Extra-Terrestrial",
+    "Alien",
+    "Men in Black",
+    "Moon Bike"
+   ],
+   "answer": 0,
+   "id": 119
+  },
+  {
+   "type": "emoji",
+   "difficulty": "hard",
+   "display": "🍫🏭🎩",
+   "question": "Which movie is this?",
+   "options": [
+    "Charlie and the Chocolate Factory",
+    "Matilda",
+    "Candyland",
+    "Chocolate Dentist"
+   ],
+   "answer": 0,
+   "id": 120
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "⏳🚗⚡",
+   "question": "Which movie is this?",
+   "options": [
+    "Back to the Future",
+    "Fast & Furious",
+    "Time Cop",
+    "Slow Car 1985"
+   ],
+   "answer": 0,
+   "id": 121
+  },
+  {
+   "type": "emoji",
+   "difficulty": "hard",
+   "display": "🧑‍🚀🌽🕳️",
+   "question": "Which movie is this?",
+   "options": [
+    "Interstellar",
+    "Gravity",
+    "The Martian",
+    "Farm in Space"
+   ],
+   "answer": 0,
+   "id": 122
+  },
+  {
+   "type": "emoji",
+   "difficulty": "hard",
+   "display": "💃🎶🌆",
+   "question": "Which movie is this?",
+   "options": [
+    "La La Land",
+    "Grease",
+    "Mamma Mia!",
+    "Dancing in the Dark"
+   ],
+   "answer": 0,
+   "id": 123
+  },
+  {
+   "type": "emoji",
+   "difficulty": "hard",
+   "display": "🧟‍♂️🏃🌍",
+   "question": "Which movie is this?",
+   "options": [
+    "World War Z",
+    "Train to Busan",
+    "Zombieland",
+    "Slow Walkers"
+   ],
+   "answer": 0,
+   "id": 124
+  },
+  {
+   "type": "emoji",
+   "difficulty": "hard",
+   "display": "🦁🧙‍♀️🚪",
+   "question": "Which movie is this?",
+   "options": [
+    "The Chronicles of Narnia",
+    "The Lion King",
+    "Harry Potter",
+    "Door to Lion"
+   ],
+   "answer": 0,
+   "id": 125
+  },
+  {
+   "type": "emoji",
+   "difficulty": "hard",
+   "display": "🏀🐰",
+   "question": "Which movie is this?",
+   "options": [
+    "Space Jam",
+    "Hoop Dreams",
+    "Rabbit Ball",
+    "Bugs Bunny 2"
+   ],
+   "answer": 0,
+   "id": 126
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "🦸‍♀️⭐🏺",
+   "question": "Which movie is this?",
+   "options": [
+    "Wonder Woman",
+    "Captain Marvel",
+    "Supergirl",
+    "Amazon Delivery"
+   ],
+   "answer": 0,
+   "id": 127
+  },
+  {
+   "type": "emoji",
+   "difficulty": "hard",
+   "display": "🤡🎈🌧️",
+   "question": "Which movie is this?",
+   "options": [
+    "It",
+    "Joker",
+    "Clown School",
+    "Balloon Party"
+   ],
+   "answer": 0,
+   "id": 128
+  },
+  {
+   "type": "emoji",
+   "difficulty": "medium",
+   "display": "🐘🪶✈️",
+   "question": "Which movie is this?",
+   "options": [
+    "Dumbo",
+    "The Lion King",
+    "Elephant Boy",
+    "Flying Pig"
+   ],
+   "answer": 0,
+   "id": 129
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"A penny saved is a penny ___\"",
+   "options": [
+    "earned",
+    "spent",
+    "lost",
+    "stolen"
+   ],
+   "answer": 0,
+   "id": 130
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"Actions speak louder than ___\"",
+   "options": [
+    "words",
+    "noise",
+    "phones",
+    "goals"
+   ],
+   "answer": 0,
+   "id": 131
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"Practice makes ___\"",
+   "options": [
+    "perfect",
+    "money",
+    "tired",
+    "noise"
+   ],
+   "answer": 0,
+   "id": 132
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"Too many cooks spoil the ___\"",
+   "options": [
+    "broth",
+    "kitchen",
+    "menu",
+    "chef"
+   ],
+   "answer": 0,
+   "id": 133
+  },
+  {
+   "type": "line",
+   "difficulty": "medium",
+   "question": "Finish it: \"When in Rome, do as the ___ do\"",
+   "options": [
+    "Romans",
+    "Greeks",
+    "Ethiopians",
+    "Gladiators"
+   ],
+   "answer": 0,
+   "id": 134
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"A picture is worth a thousand ___\"",
+   "options": [
+    "words",
+    "likes",
+    "dollars",
+    "pixels"
+   ],
+   "answer": 0,
+   "id": 135
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"Better late than ___\"",
+   "options": [
+    "never",
+    "early",
+    "sorry",
+    "ever"
+   ],
+   "answer": 0,
+   "id": 136
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"Look before you ___\"",
+   "options": [
+    "leap",
+    "sleep",
+    "talk",
+    "text"
+   ],
+   "answer": 0,
+   "id": 137
+  },
+  {
+   "type": "line",
+   "difficulty": "medium",
+   "question": "Finish it: \"Rome wasn't built in a ___\"",
+   "options": [
+    "day",
+    "week",
+    "hurry",
+    "phone call"
+   ],
+   "answer": 0,
+   "id": 138
+  },
+  {
+   "type": "line",
+   "difficulty": "medium",
+   "question": "Finish it: \"The pen is mightier than the ___\"",
+   "options": [
+    "sword",
+    "pencil",
+    "eraser",
+    "phone"
+   ],
+   "answer": 0,
+   "id": 139
+  },
+  {
+   "type": "line",
+   "difficulty": "medium",
+   "question": "Finish it: \"Birds of a feather flock ___\"",
+   "options": [
+    "together",
+    "south",
+    "home",
+    "online"
+   ],
+   "answer": 0,
+   "id": 140
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"Don't put all your eggs in one ___\"",
+   "options": [
+    "basket",
+    "pan",
+    "pocket",
+    "fridge"
+   ],
+   "answer": 0,
+   "id": 141
+  },
+  {
+   "type": "line",
+   "difficulty": "medium",
+   "question": "Finish it: \"You can't teach an old dog new ___\"",
+   "options": [
+    "tricks",
+    "names",
+    "songs",
+    "apps"
+   ],
+   "answer": 0,
+   "id": 142
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"Two heads are better than ___\"",
+   "options": [
+    "one",
+    "none",
+    "three",
+    "a hat"
+   ],
+   "answer": 0,
+   "id": 143
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"Laughter is the best ___\"",
+   "options": [
+    "medicine",
+    "gift",
+    "music",
+    "exam"
+   ],
+   "answer": 0,
+   "id": 144
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"An apple a day keeps the ___ away\"",
+   "options": [
+    "doctor",
+    "teacher",
+    "landlord",
+    "bus"
+   ],
+   "answer": 0,
+   "id": 145
+  },
+  {
+   "type": "line",
+   "difficulty": "easy",
+   "question": "Finish it: \"Curiosity killed the ___\"",
+   "options": [
+    "cat",
+    "dog",
+    "clock",
+    "teacher"
+   ],
+   "answer": 0,
+   "id": 146
+  },
+  {
+   "type": "line",
+   "difficulty": "medium",
+   "question": "Finish it: \"The grass is always greener on the other ___\"",
+   "options": [
+    "side",
+    "road",
+    "phone",
+    "team"
+   ],
+   "answer": 0,
+   "id": 147
+  },
+  {
+   "type": "line",
+   "difficulty": "medium",
+   "question": "Finish it: \"Don't count your chickens before they ___\"",
+   "options": [
+    "hatch",
+    "run",
+    "pay",
+    "sing"
+   ],
+   "answer": 0,
+   "id": 148
+  },
+  {
+   "type": "line",
+   "difficulty": "medium",
+   "question": "Finish it: \"Absence makes the heart grow ___\"",
+   "options": [
+    "fonder",
+    "lighter",
+    "angry",
+    "hungry"
+   ],
+   "answer": 0,
+   "id": 149
+  },
+  {
+   "type": "line",
+   "difficulty": "hard",
+   "question": "Amharic proverb: \"ድር ቢያብር ___ ያስር\"",
+   "options": [
+    "አንበሳ",
+    "ዝሆን",
+    "ሰማይ",
+    "ሞተር"
+   ],
+   "answer": 0,
+   "id": 150
+  },
+  {
+   "type": "quote",
+   "difficulty": "easy",
+   "display": "\"Hakuna Matata!\"",
+   "question": "Who said it?",
+   "options": [
+    "Timon & Pumbaa",
+    "Simba",
+    "Mufasa",
+    "A tourist in Kenya"
+   ],
+   "answer": 0,
+   "id": 151
+  },
+  {
+   "type": "quote",
+   "difficulty": "easy",
+   "display": "\"Just keep swimming.\"",
+   "question": "Who said it?",
+   "options": [
+    "Dory",
+    "Nemo",
+    "Marlin",
+    "Michael Phelps"
+   ],
+   "answer": 0,
+   "id": 152
+  },
+  {
+   "type": "quote",
+   "difficulty": "easy",
+   "display": "\"I'm the king of the world!\"",
+   "question": "Who said it?",
+   "options": [
+    "Jack Dawson (Titanic)",
+    "Shrek",
+    "Aladdin",
+    "Your cousin at a wedding"
+   ],
+   "answer": 0,
+   "id": 153
+  },
+  {
+   "type": "quote",
+   "difficulty": "hard",
+   "display": "\"Here's looking at you, kid.\"",
+   "question": "Who said it?",
+   "options": [
+    "Rick Blaine (Casablanca)",
+    "James Bond",
+    "Indiana Jones",
+    "Forrest Gump"
+   ],
+   "answer": 0,
+   "id": 154
+  },
+  {
+   "type": "quote",
+   "difficulty": "easy",
+   "display": "\"My precious.\"",
+   "question": "Who said it?",
+   "options": [
+    "Gollum",
+    "Frodo",
+    "Gandalf",
+    "Your phone's owner"
+   ],
+   "answer": 0,
+   "id": 155
+  },
+  {
+   "type": "quote",
+   "difficulty": "easy",
+   "display": "\"I am your father.\"",
+   "question": "Who said it?",
+   "options": [
+    "Darth Vader",
+    "Yoda",
+    "Luke Skywalker",
+    "Your actual father"
+   ],
+   "answer": 0,
+   "id": 156
+  },
+  {
+   "type": "quote",
+   "difficulty": "medium",
+   "display": "\"Hasta la vista, baby.\"",
+   "question": "Who said it?",
+   "options": [
+    "The Terminator",
+    "Rocky",
+    "Shrek",
+    "A Spanish teacher"
+   ],
+   "answer": 0,
+   "id": 157
+  },
+  {
+   "type": "quote",
+   "difficulty": "medium",
+   "display": "\"There's no place like home.\"",
+   "question": "Who said it?",
+   "options": [
+    "Dorothy (The Wizard of Oz)",
+    "Alice",
+    "Cinderella",
+    "A tired student"
+   ],
+   "answer": 0,
+   "id": 158
+  },
+  {
+   "type": "quote",
+   "difficulty": "medium",
+   "display": "\"Elementary, my dear Watson.\"",
+   "question": "Who said it?",
+   "options": [
+    "Sherlock Holmes",
+    "Hercule Poirot",
+    "Dr. Watson",
+    "Inspector Gadget"
+   ],
+   "answer": 0,
+   "id": 159
+  },
+  {
+   "type": "quote",
+   "difficulty": "easy",
+   "display": "\"Avengers, assemble!\"",
+   "question": "Who said it?",
+   "options": [
+    "Captain America",
+    "Thor",
+    "Hulk",
+    "The group-chat admin"
+   ],
+   "answer": 0,
+   "id": 160
+  },
+  {
+   "type": "quote",
+   "difficulty": "easy",
+   "display": "\"I am Iron Man.\"",
+   "question": "Who said it?",
+   "options": [
+    "Tony Stark",
+    "Thor",
+    "Hawkeye",
+    "A very shiny man"
+   ],
+   "answer": 0,
+   "id": 161
+  },
+  {
+   "type": "quote",
+   "difficulty": "medium",
+   "display": "\"With great power comes great responsibility.\"",
+   "question": "Who said it?",
+   "options": [
+    "Uncle Ben (Spider-Man)",
+    "Batman",
+    "Superman",
+    "Your teacher"
+   ],
+   "answer": 0,
+   "id": 162
+  },
+  {
+   "type": "quote",
+   "difficulty": "easy",
+   "display": "\"Wakanda forever!\"",
+   "question": "Who said it?",
+   "options": [
+    "Black Panther's people",
+    "Thanos",
+    "Loki",
+    "Wakanda's tourism office"
+   ],
+   "answer": 0,
+   "id": 163
+  },
+  {
+   "type": "quote",
+   "difficulty": "hard",
+   "display": "\"It's alive! It's alive!\"",
+   "question": "Who said it?",
+   "options": [
+    "Dr. Frankenstein",
+    "Dracula",
+    "The Mummy",
+    "A man with a new phone"
+   ],
+   "answer": 0,
+   "id": 164
+  },
+  {
+   "type": "quote",
+   "difficulty": "easy",
+   "display": "\"Ogres are like onions.\"",
+   "question": "Who said it?",
+   "options": [
+    "Shrek",
+    "Donkey",
+    "Fiona",
+    "A confused chef"
+   ],
+   "answer": 0,
+   "id": 165
+  },
+  {
+   "type": "quote",
+   "difficulty": "medium",
+   "display": "\"Do. Or do not. There is no try.\"",
+   "question": "Who said it?",
+   "options": [
+    "Yoda",
+    "Obi-Wan",
+    "Gandalf",
+    "Your gym coach"
+   ],
+   "answer": 0,
+   "id": 166
+  },
+  {
+   "type": "quote",
+   "difficulty": "medium",
+   "display": "\"Yer a wizard, Harry.\"",
+   "question": "Who said it?",
+   "options": [
+    "Hagrid",
+    "Dumbledore",
+    "Snape",
+    "Ron"
+   ],
+   "answer": 0,
+   "id": 167
+  },
+  {
+   "type": "quote",
+   "difficulty": "easy",
+   "display": "\"Bond. James Bond.\"",
+   "question": "Who said it?",
+   "options": [
+    "James Bond",
+    "Jason Bourne",
+    "Ethan Hunt",
+    "Mr. Bean"
+   ],
+   "answer": 0,
+   "id": 168
+  },
+  {
+   "type": "quote",
+   "difficulty": "hard",
+   "display": "\"You're gonna need a bigger boat.\"",
+   "question": "Who said it?",
+   "options": [
+    "Chief Brody (Jaws)",
+    "Captain Hook",
+    "Jack Sparrow",
+    "Noah"
+   ],
+   "answer": 0,
+   "id": 169
+  },
+  {
+   "type": "quote",
+   "difficulty": "medium",
+   "display": "\"Wax on, wax off.\"",
+   "question": "Who said it?",
+   "options": [
+    "Mr. Miyagi (The Karate Kid)",
+    "Bruce Lee",
+    "Master Oogway",
+    "A car-wash worker"
+   ],
+   "answer": 0,
+   "id": 170
+  },
+  {
+   "type": "quote",
+   "difficulty": "medium",
+   "display": "\"Float like a butterfly, sting like a bee.\"",
+   "question": "Who said it?",
+   "options": [
+    "Muhammad Ali",
+    "Mike Tyson",
+    "Bruce Lee",
+    "A very confused insect"
+   ],
+   "answer": 0,
+   "id": 171
+  },
+  {
+   "type": "quote",
+   "difficulty": "hard",
+   "display": "\"The only thing we have to fear is fear itself.\"",
+   "question": "Who said it?",
+   "options": [
+    "Franklin D. Roosevelt",
+    "Winston Churchill",
+    "Abraham Lincoln",
+    "A scared student"
+   ],
+   "answer": 0,
+   "id": 172
+  },
+  {
+   "type": "quote",
+   "difficulty": "hard",
+   "display": "\"Veni, vidi, vici.\"",
+   "question": "Who said it?",
+   "options": [
+    "Julius Caesar",
+    "Napoleon",
+    "Cleopatra",
+    "An Italian waiter"
+   ],
+   "answer": 0,
+   "id": 173
+  },
+  {
+   "type": "quote",
+   "difficulty": "medium",
+   "display": "\"That's one small step for man, one giant leap for mankind.\"",
+   "question": "Who said it?",
+   "options": [
+    "Neil Armstrong",
+    "Buzz Lightyear",
+    "Yuri Gagarin",
+    "Elon Musk"
+   ],
+   "answer": 0,
+   "id": 174
+  },
+  {
+   "type": "quote",
+   "difficulty": "medium",
+   "display": "\"To be, or not to be, that is the question.\"",
+   "question": "Who said it?",
+   "options": [
+    "Hamlet",
+    "Romeo",
+    "Macbeth",
+    "A student before exams"
+   ],
+   "answer": 0,
+   "id": 175
+  },
+  {
+   "type": "football",
+   "difficulty": "easy",
+   "question": "How long is a standard football match (without extra time)?",
+   "options": [
+    "90 minutes",
+    "60 minutes",
+    "120 minutes",
+    "Until the referee is tired"
+   ],
+   "answer": 0,
+   "id": 176
+  },
+  {
+   "type": "football",
+   "difficulty": "easy",
+   "question": "Which part of the body can field players NOT use to touch the ball?",
+   "options": [
+    "Hands",
+    "Head",
+    "Chest",
+    "Knees"
+   ],
+   "answer": 0,
+   "id": 177
+  },
+  {
+   "type": "football",
+   "difficulty": "easy",
+   "question": "What do you call it when a player scores three goals in one match?",
+   "options": [
+    "A hat-trick",
+    "A triple play",
+    "A goal rain",
+    "A Messi special"
+   ],
+   "answer": 0,
+   "id": 178
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "Which country hosted the 2010 World Cup, the first in Africa?",
+   "options": [
+    "South Africa",
+    "Nigeria",
+    "Egypt",
+    "Ethiopia"
+   ],
+   "answer": 0,
+   "id": 179
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "Which country hosted the 2018 World Cup?",
+   "options": [
+    "Russia",
+    "Brazil",
+    "Qatar",
+    "Germany"
+   ],
+   "answer": 0,
+   "id": 180
+  },
+  {
+   "type": "football",
+   "difficulty": "easy",
+   "question": "Which country is Neymar from?",
+   "options": [
+    "Brazil",
+    "Portugal",
+    "Argentina",
+    "Spain"
+   ],
+   "answer": 0,
+   "id": 181
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "Who won the Ballon d'Or in 2023?",
+   "options": [
+    "Lionel Messi",
+    "Cristiano Ronaldo",
+    "Erling Haaland",
+    "Kylian Mbappé"
+   ],
+   "answer": 0,
+   "id": 182
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "Which country won the 2014 World Cup?",
+   "options": [
+    "Germany",
+    "Argentina",
+    "Brazil",
+    "Spain"
+   ],
+   "answer": 0,
+   "id": 183
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "Which country won the 2018 World Cup?",
+   "options": [
+    "France",
+    "Croatia",
+    "Belgium",
+    "England"
+   ],
+   "answer": 0,
+   "id": 184
+  },
+  {
+   "type": "football",
+   "difficulty": "hard",
+   "question": "Which country hosted and won the very first World Cup in 1930?",
+   "options": [
+    "Uruguay",
+    "Brazil",
+    "Italy",
+    "Argentina"
+   ],
+   "answer": 0,
+   "id": 185
+  },
+  {
+   "type": "football",
+   "difficulty": "easy",
+   "question": "What colours are on the Ethiopian flag?",
+   "options": [
+    "Green, yellow and red",
+    "Blue, white and red",
+    "Green, white and black",
+    "Red, black and gold"
+   ],
+   "answer": 0,
+   "id": 186
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "What is the name of Ethiopia's top football league?",
+   "options": [
+    "Ethiopian Premier League",
+    "Habesha Super League",
+    "Walia Cup League",
+    "Addis Champions League"
+   ],
+   "answer": 0,
+   "id": 187
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "Saint George SC, a famous Ethiopian club, is from which city?",
+   "options": [
+    "Addis Ababa",
+    "Hawassa",
+    "Bahir Dar",
+    "Wolkite"
+   ],
+   "answer": 0,
+   "id": 188
+  },
+  {
+   "type": "football",
+   "difficulty": "hard",
+   "question": "Which country hosted and won the 1962 Africa Cup of Nations?",
+   "options": [
+    "Ethiopia",
+    "Egypt",
+    "Ghana",
+    "Nigeria"
+   ],
+   "answer": 0,
+   "id": 189
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "Which club is nicknamed \"Los Blancos\"?",
+   "options": [
+    "Real Madrid",
+    "Barcelona",
+    "Atlético Madrid",
+    "Sevilla"
+   ],
+   "answer": 0,
+   "id": 190
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "Which club is nicknamed \"The Red Devils\"?",
+   "options": [
+    "Manchester United",
+    "Liverpool",
+    "Arsenal",
+    "Red Devil FC of Gondar"
+   ],
+   "answer": 0,
+   "id": 191
+  },
+  {
+   "type": "football",
+   "difficulty": "hard",
+   "question": "Which club is nicknamed \"The Toffees\"?",
+   "options": [
+    "Everton",
+    "Chelsea",
+    "Leicester City",
+    "Sweet FC"
+   ],
+   "answer": 0,
+   "id": 192
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "How many World Cups has Lionel Messi won?",
+   "options": [
+    "One (2022)",
+    "Zero",
+    "Two",
+    "Five"
+   ],
+   "answer": 0,
+   "id": 193
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "Which three countries co-host the 2026 World Cup?",
+   "options": [
+    "USA, Canada and Mexico",
+    "Brazil, Chile and Peru",
+    "Spain, Portugal and Morocco",
+    "Japan, Korea and China"
+   ],
+   "answer": 0,
+   "id": 194
+  },
+  {
+   "type": "football",
+   "difficulty": "hard",
+   "question": "Which African team was the first to reach a World Cup semi-final (2022)?",
+   "options": [
+    "Morocco",
+    "Senegal",
+    "Ghana",
+    "Cameroon"
+   ],
+   "answer": 0,
+   "id": 195
+  },
+  {
+   "type": "football",
+   "difficulty": "hard",
+   "question": "From how far away is a penalty kick taken?",
+   "options": [
+    "12 yards (about 11 metres)",
+    "5 metres",
+    "20 metres",
+    "As far as the player wants"
+   ],
+   "answer": 0,
+   "id": 196
+  },
+  {
+   "type": "football",
+   "difficulty": "hard",
+   "question": "Which club won the 2022-23 Champions League?",
+   "options": [
+    "Manchester City",
+    "Real Madrid",
+    "Inter Milan",
+    "Bayern Munich"
+   ],
+   "answer": 0,
+   "id": 197
+  },
+  {
+   "type": "football",
+   "difficulty": "easy",
+   "question": "Which country is Mohamed Salah from?",
+   "options": [
+    "Egypt",
+    "Morocco",
+    "Algeria",
+    "Kenya"
+   ],
+   "answer": 0,
+   "id": 198
+  },
+  {
+   "type": "football",
+   "difficulty": "medium",
+   "question": "Which country is Sadio Mané from?",
+   "options": [
+    "Senegal",
+    "Mali",
+    "Nigeria",
+    "Ivory Coast"
+   ],
+   "answer": 0,
+   "id": 199
+  }
+ ]
+}

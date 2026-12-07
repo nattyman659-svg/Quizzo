@@ -1,0 +1,132 @@
+{
+  "questions": [
+    { "id": 1, "type": "emoji", "difficulty": "easy", "display": "🦁👑", "question": "Which movie is this?", "options": ["The Lion King", "Madagascar", "Jungle Book", "Lion Man: The Hair Strikes Back"], "answer": 0 },
+    { "id": 2, "type": "emoji", "difficulty": "easy", "display": "🚢🧊💔", "question": "Which movie is this?", "options": ["Titanic", "Frozen", "A Boat Called Regret", "Ice Age"], "answer": 0 },
+    { "id": 3, "type": "emoji", "difficulty": "easy", "display": "🧊👸⛄", "question": "Which movie is this?", "options": ["Frozen", "Cinderella", "Moana", "Snow Mama"], "answer": 0 },
+    { "id": 4, "type": "emoji", "difficulty": "easy", "display": "🐠🔍👨‍👦", "question": "Which movie is this?", "options": ["Finding Nemo", "Shark Tale", "The Little Mermaid", "Fish & Chips"], "answer": 0 },
+    { "id": 5, "type": "emoji", "difficulty": "easy", "display": "🕷️🧑🏙️", "question": "Which movie is this?", "options": ["Spider-Man", "Ant-Man", "Batman", "Spider-Dad"], "answer": 0 },
+    { "id": 6, "type": "emoji", "difficulty": "easy", "display": "🧞‍♂️🪔🐒", "question": "Which movie is this?", "options": ["Aladdin", "Shrek", "Moana", "Genie Needs a Job"], "answer": 0 },
+    { "id": 7, "type": "emoji", "difficulty": "medium", "display": "🧙‍♂️💍🌋", "question": "Which movie is this?", "options": ["The Lord of the Rings", "Harry Potter", "The Hobbit: Part 0", "Ring Pop the Movie"], "answer": 0 },
+    { "id": 8, "type": "emoji", "difficulty": "medium", "display": "🦈🌊😱", "question": "Which movie is this?", "options": ["Jaws", "Finding Nemo", "Aquaman", "Big Fish Small Pond"], "answer": 0 },
+    { "id": 9, "type": "emoji", "difficulty": "medium", "display": "🦇🃏", "question": "Which movie is this?", "options": ["The Dark Knight", "Batman & Robin Go Shopping", "Joker's Birthday", "Bat Cards"], "answer": 0 },
+    { "id": 10, "type": "emoji", "difficulty": "medium", "display": "🐼🥋", "question": "Which movie is this?", "options": ["Kung Fu Panda", "Madagascar", "Mulan", "Panda Express"], "answer": 0 },
+    { "id": 11, "type": "emoji", "difficulty": "hard", "display": "🤖🚗💥", "question": "Which movie franchise is this?", "options": ["Transformers", "Cars", "Robocop", "Fast & Furious"], "answer": 0 },
+    { "id": 12, "type": "emoji", "difficulty": "hard", "display": "🏝️🏐🧔", "question": "Which movie is this?", "options": ["Cast Away", "Jumanji", "Moana", "Wilson Goes on Vacation"], "answer": 0 },
+
+    { "id": 20, "type": "line", "difficulty": "easy", "question": "Finish it: \"Every cloud has a silver ___\"", "options": ["lining", "spoon", "phone", "plate"], "answer": 0 },
+    { "id": 21, "type": "line", "difficulty": "easy", "question": "Finish it: \"Don't judge a book by its ___\"", "options": ["cover", "price", "weight", "Wi-Fi"], "answer": 0 },
+    { "id": 22, "type": "line", "difficulty": "easy", "question": "Finish it: \"The early bird catches the ___\"", "options": ["worm", "bus", "network", "bill"], "answer": 0 },
+    { "id": 23, "type": "line", "difficulty": "medium", "question": "Finish it: \"To be, or not to be, that is the ___\"", "options": ["question", "answer", "problem", "exam"], "answer": 0 },
+    { "id": 24, "type": "line", "difficulty": "medium", "question": "Finish it: \"Houston, we have a ___\"", "options": ["problem", "pizza", "signal", "plan"], "answer": 0 },
+    { "id": 25, "type": "line", "difficulty": "medium", "question": "Finish it: \"Life is like a box of ___\"", "options": ["chocolates", "injera", "surprises", "socks"], "answer": 0 },
+    { "id": 26, "type": "line", "difficulty": "hard", "question": "Amharic proverb: \"ቀስ በቀስ እንቁላል በ___ ይሄዳል\"", "options": ["እግሩ", "ክንፉ", "ሞተር", "ጎማ"], "answer": 0 },
+
+    { "id": 30, "type": "quote", "difficulty": "easy", "display": "\"I'll be back.\"", "question": "Who said it?", "options": ["The Terminator", "Shrek", "Rocky", "Your landlord"], "answer": 0 },
+    { "id": 31, "type": "quote", "difficulty": "easy", "display": "\"To infinity and beyond!\"", "question": "Who said it?", "options": ["Buzz Lightyear", "Woody", "Superman", "Elon's rocket"], "answer": 0 },
+    { "id": 32, "type": "quote", "difficulty": "easy", "display": "\"I am Groot.\"", "question": "Who said it?", "options": ["Groot", "Thanos", "Rocket", "A very confused tree"], "answer": 0 },
+    { "id": 33, "type": "quote", "difficulty": "medium", "display": "\"Why so serious?\"", "question": "Who said it?", "options": ["The Joker", "Batman", "Two-Face", "Your math teacher"], "answer": 0 },
+    { "id": 34, "type": "quote", "difficulty": "medium", "display": "\"You shall not pass!\"", "question": "Who said it?", "options": ["Gandalf", "Dumbledore", "Frodo", "A security guard"], "answer": 0 },
+    { "id": 35, "type": "quote", "difficulty": "hard", "display": "\"I think, therefore I am.\"", "question": "Who said it?", "options": ["René Descartes", "Albert Einstein", "Isaac Newton", "Your group-project leader"], "answer": 0 },
+    { "id": 36, "type": "quote", "difficulty": "hard", "display": "\"I have a dream.\"", "question": "Who said it in his famous 1963 speech?", "options": ["Martin Luther King Jr.", "Nelson Mandela", "Barack Obama", "A sleepy student"], "answer": 0 },
+
+    { "id": 40, "type": "football", "difficulty": "easy", "question": "How many players does one team have on the pitch?", "options": ["11", "9", "13", "As many as can run"], "answer": 0 },
+    { "id": 41, "type": "football", "difficulty": "easy", "question": "Which card sends a player off the pitch?", "options": ["Red", "Yellow", "Blue", "Library card"], "answer": 0 },
+    { "id": 42, "type": "football", "difficulty": "easy", "question": "Which country is Cristiano Ronaldo from?", "options": ["Portugal", "Spain", "Brazil", "Mars"], "answer": 0 },
+    { "id": 43, "type": "football", "difficulty": "easy", "question": "Which country won the 2022 World Cup?", "options": ["Argentina", "France", "Brazil", "Germany"], "answer": 0 },
+    { "id": 44, "type": "football", "difficulty": "medium", "question": "Which country has won the most World Cups?", "options": ["Brazil", "Germany", "Italy", "Argentina"], "answer": 0 },
+    { "id": 45, "type": "football", "difficulty": "medium", "question": "Which club is nicknamed \"The Gunners\"?", "options": ["Arsenal", "Chelsea", "Liverpool", "Everton"], "answer": 0 },
+    { "id": 46, "type": "football", "difficulty": "medium", "question": "What is the Ethiopian national team's nickname?", "options": ["Walias (Walia Ibex)", "The Lions", "The Eagles", "The Spicy Injera"], "answer": 0 },
+    { "id": 47, "type": "football", "difficulty": "hard", "question": "Real Madrid play their home games at which stadium?", "options": ["Santiago Bernabéu", "Camp Nou", "Old Trafford", "Anfield"], "answer": 0 },
+    { "id": 48, "type": "football", "difficulty": "hard", "question": "In which year did Ethiopia win the Africa Cup of Nations?", "options": ["1962", "1974", "1990", "2004"], "answer": 0 },
+
+    { "id": 50, "type": "flag", "difficulty": "easy", "display": "🇪🇹", "question": "Whose flag is this?", "options": ["Ethiopia", "Ghana", "Senegal", "Bolivia"], "answer": 0 },
+    { "id": 51, "type": "flag", "difficulty": "easy", "display": "🇯🇵", "question": "Whose flag is this?", "options": ["Japan", "Bangladesh", "Palau", "Switzerland"], "answer": 0 },
+    { "id": 52, "type": "flag", "difficulty": "easy", "display": "🇧🇷", "question": "Whose flag is this?", "options": ["Brazil", "Portugal", "Colombia", "Jamaica"], "answer": 0 },
+    { "id": 53, "type": "flag", "difficulty": "medium", "display": "🇨🇦", "question": "Whose flag is this?", "options": ["Canada", "Peru", "Austria", "Maple Syrup Land"], "answer": 0 },
+    { "id": 54, "type": "flag", "difficulty": "medium", "display": "🇰🇪", "question": "Whose flag is this?", "options": ["Kenya", "Malawi", "Tanzania", "Uganda"], "answer": 0 },
+    { "id": 55, "type": "flag", "difficulty": "hard", "display": "🇮🇹", "question": "Whose flag is this?", "options": ["Italy", "Ireland", "Mexico", "Hungary"], "answer": 0 },
+    { "id": 56, "type": "food", "difficulty": "easy", "display": "🍣", "question": "Which country is most famous for this food?", "options": ["Japan", "Brazil", "Kenya", "Norway"], "answer": 0 },
+    { "id": 57, "type": "food", "difficulty": "easy", "display": "🍕", "question": "Which country invented this food?", "options": ["Italy", "USA", "Ethiopia", "Egypt"], "answer": 0 },
+    { "id": 58, "type": "food", "difficulty": "easy", "display": "🌮", "question": "Which country is this food from?", "options": ["Mexico", "Spain", "Chile", "Canada"], "answer": 0 },
+    { "id": 59, "type": "food", "difficulty": "medium", "display": "🥐", "question": "Which country is famous for this breakfast?", "options": ["France", "Germany", "Ethiopia", "China"], "answer": 0 },
+    { "id": 60, "type": "food", "difficulty": "medium", "display": "🫓", "question": "This flatbread (injera is similar) is a staple in which country?", "options": ["Ethiopia", "Argentina", "Finland", "Peru"], "answer": 0 },
+
+    { "id": 70, "type": "blur", "difficulty": "easy", "display": "🐘", "question": "What is hidden behind the blur?", "options": ["Elephant", "Hippo", "Giant mouse", "Mountain"], "answer": 0 },
+    { "id": 71, "type": "blur", "difficulty": "easy", "display": "⚽", "question": "What is hidden behind the blur?", "options": ["Football", "Orange", "Moon", "Cabbage"], "answer": 0 },
+    { "id": 72, "type": "blur", "difficulty": "easy", "display": "🍔", "question": "What is hidden behind the blur?", "options": ["Burger", "Hat", "Cake", "Wheel"], "answer": 0 },
+    { "id": 73, "type": "blur", "difficulty": "medium", "display": "🚀", "question": "What is hidden behind the blur?", "options": ["Rocket", "Pencil", "Carrot", "Flying injera"], "answer": 0 },
+    { "id": 74, "type": "blur", "difficulty": "medium", "display": "🎸", "question": "What is hidden behind the blur?", "options": ["Guitar", "Violin", "Frying pan", "Tennis racket"], "answer": 0 },
+    { "id": 75, "type": "blur", "difficulty": "hard", "display": "🐧", "question": "What is hidden behind the blur?", "options": ["Penguin", "Panda", "Waiter", "Seal"], "answer": 0 }
+  ],
+
+  "personality": {
+    "title": "Which celebrity are you?",
+    "questions": [
+      {
+        "question": "It's Saturday. What are you doing?",
+        "options": [
+          { "text": "Chilling and watching a match", "points": { "calm": 2 } },
+          { "text": "Training or working on my goals", "points": { "grind": 2 } },
+          { "text": "Making everyone laugh at a party", "points": { "funny": 2 } },
+          { "text": "Going for a long run at sunrise", "points": { "legend": 2 } }
+        ]
+      },
+      {
+        "question": "Your friends would say you are...",
+        "options": [
+          { "text": "The calm one", "points": { "calm": 2 } },
+          { "text": "The most disciplined one", "points": { "grind": 2 } },
+          { "text": "The funniest one", "points": { "funny": 2 } },
+          { "text": "The humble one with big achievements", "points": { "legend": 2 } }
+        ]
+      },
+      {
+        "question": "Pick a superpower:",
+        "options": [
+          { "text": "Never losing the ball", "points": { "calm": 2 } },
+          { "text": "Never getting tired", "points": { "grind": 2 } },
+          { "text": "Making anyone laugh instantly", "points": { "funny": 2 } },
+          { "text": "Running forever without stopping", "points": { "legend": 2 } }
+        ]
+      },
+      {
+        "question": "How do you handle exam week?",
+        "options": [
+          { "text": "Stay cool, it works out", "points": { "calm": 2 } },
+          { "text": "A strict study schedule", "points": { "grind": 2 } },
+          { "text": "Memes about how doomed I am", "points": { "funny": 2 } },
+          { "text": "Slow and steady every day", "points": { "legend": 2 } }
+        ]
+      }
+    ],
+    "results": {
+      "calm": { "name": "The Calm Genius 😎", "celebrity": "Lionel Messi vibes", "text": "Quiet on the outside, magic on the inside." },
+      "grind": { "name": "The Hard Worker 💪", "celebrity": "Cristiano Ronaldo vibes", "text": "You win by out-working everybody." },
+      "funny": { "name": "The Entertainer 🤣", "celebrity": "Kevin Hart vibes", "text": "Any room is better when you walk in." },
+      "legend": { "name": "The Humble Legend 🏃", "celebrity": "Haile Gebrselassie vibes", "text": "Steady, respected, and unstoppable." }
+    }
+  },
+
+  "messages": {
+    "praise": [
+      "Okay, Einstein! 🧠",
+      "Too easy for you, wasn't it? 😎",
+      "On fire! 🔥",
+      "The couch expert strikes again 🛋️",
+      "Big brain energy!"
+    ],
+    "roast": [
+      "Even autocorrect is disappointed. 😬",
+      "Interesting choice... wrong, but interesting.",
+      "We'll pretend that didn't happen. 🙈",
+      "Your phone just rolled its eyes.",
+      "Bold guess. Terrible, but bold."
+    ],
+    "titles": [
+      { "minPercent": 100, "title": "Hollywood called, they want their brain back 🎬" },
+      { "minPercent": 70, "title": "Certified couch expert 🛋️" },
+      { "minPercent": 40, "title": "Casual Netflix watcher 🍿" },
+      { "minPercent": 0, "title": "Lives under a rock 🪨" }
+    ]
+  }
+}
