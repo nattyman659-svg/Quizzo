@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    background: radial-gradient(circle at top center, #1b2a4a 0%, #0e1628 70%, #080d19 100%);
+  background-attachment: fixed;
+  color: #f0f4f8;
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+
+}
+
+
+.header{
+    width: 50%;
+    max-width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.right-side-top {
+  display: flex;
+  align-items: center;
+}
+.logo {
+  width: 50px;
+  height: 50px;
+}
+
+.logo-text {
+ font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    font-size: 2rem;
+}
+.left-side-top {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.streak{
+    background-color: #FAF9F6;
+    color: #1b2a4a;
+    border-radius: 16px;
+    height: 30px;
+    width: 60px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+
+}
+.streak-text{
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+      font-size: 1rem;
+      text-align: center;
+      padding: 0;
+      margin: 0;
+}
+.points{
+    background-color: #FAF9F6;
+    color: #1b2a4a;
+    border-radius: 16px;
+    height: 30px;
+    width: 60px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+
+}
+.points-text{
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+      font-size: 1rem;
+      text-align: center;
+      padding: 0;
+      margin: 0;
+}
