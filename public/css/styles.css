@@ -114,4 +114,31 @@ body{
   padding: 0;
   color: #db5a1e;
 }
+.quiz-question-display{
+  width: 100%;
+  height: 17%;
+  margin: 5px 5px 0 5px;
+  background-color: #f0f4f8;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  border-radius: 16px;
 
+}
+#question-display{
+  padding: 0;
+  text-align: center;
+  font-size: 2rem;
+
+}
+.quiz-question{
+
+display: flex;
+margin: 0 5px;
+text-align: center;
+justify-content: center;
+}
+#quiz-question{
+  text-align: center;
+  font-weight: 500;
+}
