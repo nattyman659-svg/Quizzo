@@ -142,3 +142,29 @@ justify-content: center;
   text-align: center;
   font-weight: 500;
 }
+.question-type{
+  display: flex;
+  gap : 5px;
+
+}
+.difficulty{
+  border : 1px solid #18c744;
+  padding: 0 5px;
+  font-weight: 500;
+  border-radius: 16px;
+  background-color: #82d697;
+}
+.first-row-option{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 10px;
+  justify-content: space-between;
+}
+.option-one{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  justify-content: space-between;
+  width: 50%;
+}
