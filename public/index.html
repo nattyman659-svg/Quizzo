@@ -18,7 +18,7 @@
 
             <div class="left-side-top">
                 <div class="streak">
-                    <p class="streak-text">🔥<span id="streak-number">0</span></p>
+                    <img src="images/fire.png" alt="streak" /><p class="streak-text"><span id="streak-number">0</span></p>
                 </div>
                 <div class="points">
                     <p class="points-text">PTS: <span id="points-number">0</span></p>
@@ -92,18 +92,25 @@
                 <p><span id="status-detail">Questions will show here</span></p>
             </div>
             <div class="status-cards">
-                <div class="status-card-conatiner">
-                    <p class="status-score-head"> SCORE </p>
-                    <p><span id="status-score-points">0</span></p>
-                </div>
-                <div class="status-card-conatiner">
-                    <p class="status-accuracy-head"> ACCURACY </p>
-                    <p class="status-accuracy"><span id="status-correct-answers">0</span>/<span id="total-questions">0</span></p>
-                </div>
-                <div class="status-card-conatiner">
-                    <p class="status-streak-head"> STREAK </p>
-                    <p class="status-streak">🔥<span id="status-streak">0</span></p>
-                </div>
+                <div class="quizzo-stats-grid">
+  <div class="quizzo-stat-box">
+    <span class="quizzo-stat-label">SCORE</span>
+    <span id="stat-score" class="quizzo-stat-value">0</span>
+  </div>
+
+  <div class="quizzo-stat-box">
+    <span class="quizzo-stat-label">ACCURACY</span>
+    <span id="stat-accuracy" class="quizzo-stat-value">0 / 0</span>
+  </div>
+
+<div class="quizzo-stat-box">
+  <span class="quizzo-stat-label">STREAK</span>
+  <div class="quizzo-streak-value">
+    <img src="images/fire.png" alt="Streak fire" class="streak-fire-img" />
+    <span id="stat-streak">0</span>
+  </div>
+</div>
+</div>
 
             </div>
 <div class="play-again-btn">
