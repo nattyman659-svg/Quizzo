@@ -26,7 +26,7 @@
             </div>
         </header>
 
-        <section class="quiz-card">
+        <section id="quiz-card" class="quiz-card" style="display: none;">
             <div class="quiz-card-head">
                 <div class="question-type">
                 <p><span id="quiz-type">Movie Emoji</span></p>
@@ -78,6 +78,37 @@
                 <button id="next-question-btn"> Next Question ➔</button>
             </div>
 
+
+        </section>
+        <section class="status-card" id="status-card">
+            <div class="quiz-card-head">
+                <p class="completion-head"> Round Completed </p>
+                <p class="rank"> Rank <span id="rank">S</span></p>
+            </div>
+             <div class="quiz-question-display">
+                <p><span id="Status-display"> Results </span></p>
+            </div>
+              <div class="quiz-question">
+                <p><span id="status-detail">Questions will show here</span></p>
+            </div>
+            <div class="status-cards">
+                <div class="status-card-conatiner">
+                    <p class="status-score-head"> SCORE </p>
+                    <p><span id="status-score-points">0</span></p>
+                </div>
+                <div class="status-card-conatiner">
+                    <p class="status-accuracy-head"> ACCURACY </p>
+                    <p class="status-accuracy"><span id="status-correct-answers">0</span>/<span id="total-questions">0</span></p>
+                </div>
+                <div class="status-card-conatiner">
+                    <p class="status-streak-head"> STREAK </p>
+                    <p class="status-streak">🔥<span id="status-streak">0</span></p>
+                </div>
+
+            </div>
+<div class="play-again-btn">
+    <button id="play-again-btn"><img src="images/refresh-arrow.png" alt="play again" /> Play again </button>
+</div>
 
         </section>
         <footer class="footer">
