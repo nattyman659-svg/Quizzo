@@ -29,6 +29,11 @@ const firstOptionRadio = document.querySelector('#options .option-card input[typ
 
 
 
+let questionList = [];
+let currentIndex =0;
+const ROUND_LENGTH = 8;
+
+
 async function fetchNextQuestion() {
     try{
    const response = await fetch('/api/next')
@@ -37,7 +42,12 @@ async function fetchNextQuestion() {
 
    }
 const data = await response.json();
-quoteBox.textContent = `"${data.quote}`;
+
+if (!Array(data.questions) || data.questions.length === 0 ){
+    throw new Error('No questions found in JSON data');
+    
+}
+questionDisplay.textContent = `"${data.quote}`;
 authorBox.textContent = `-${data.author}`;
 } 
 
