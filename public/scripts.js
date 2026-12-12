@@ -49,15 +49,11 @@ if (!Array(data.questions) || data.questions.length === 0 ){
 }
 questionList = data.questions;
 currentIndex = 0 ;
-const total InRound = Math.min(ROUND_LENGTH, questionList.length);
+const totalInRound = Math.min(ROUND_LENGTH, questionList.length);
 if (currentQuestion) currentQuestion.textContent = currentIndex +1;
 if(remainingQuestion) remainingQuestion.textContent + totalInRound;
 renderQuestion(questionList[currentIndex]);
-    }
-
-questionDisplay.textContent = `"${data.quote}`;
-authorBox.textContent = `-${data.author}`;
-} 
+}
 
     catch(error) {
 console.error('Failed to fetch qoute: ',error);
