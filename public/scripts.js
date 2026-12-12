@@ -1,0 +1,24 @@
+const quizCard = document.getElementById('quiz-card');
+const statusCard = document.getElementById('status-card');
+const options = document.getElementById('options');
+const streakNumber = document.getElementById('streak-number');
+const pointsNumber = document.getElementById('points-number');
+const quizType = document.getElementById('quiz-type');
+const difficulty = document.getElementById('difficulty');
+const currentQuestion = document.getElementById('current-question');
+const remainingQuestion = document.getElementById('remaining-questions');
+const questionDisplay = document.getElementById('question-display');
+const quizQuestion = document.getElementById('quiz-question');
+const answerMotivation = document.getElementById('answer-motivation');
+const answerShower = document.getElementById('answer-shower');
+const nextQuestionBtn = document.getElementById('next-question-btn');
+const rank = document.getElementById('rank');
+const statusDisplay = document.getElementById('status-display');
+const statusDetail = document.getElementById('status-detail');
+const statScore = document.getElementById('stat-score');
+const statAccuracy = document.getElementById('stat-accuracy');
+const statStreak = document.getElementById('stat-streak');
+const playAgainBtn = document.getElementById('play-again-btn');
+
+
+const optionCard = document.querySelectorAll('#options .option-card');
