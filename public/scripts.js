@@ -45,17 +45,27 @@ const data = await response.json();
 
 if (!Array(data.questions) || data.questions.length === 0 ){
     throw new Error('No questions found in JSON data');
-    
+
 }
+questionList = data.questions;
+currentIndex = 0 ;
+const total InRound = Math.min(ROUND_LENGTH, questionList.length);
+if (currentQuestion) currentQuestion.textContent = currentIndex +1;
+if(remainingQuestion) remainingQuestion.textContent + totalInRound;
+renderQuestion(questionList[currentIndex]);
+    }
+
 questionDisplay.textContent = `"${data.quote}`;
 authorBox.textContent = `-${data.author}`;
 } 
 
     catch(error) {
 console.error('Failed to fetch qoute: ',error);
-quoteBox.textContent ='Could not load a qoute right now.';
-authorBox.textContent = '';
-    };
-  
+if (quizQuestion) {
+    quizQuestion.textContent = 'could not load questions right now.';
+    }
+  if (answerShower) {
+    answerShower.textContent = 'Checkyour JSON path or local server.';
+  }
 }
 
