@@ -22,3 +22,30 @@ const playAgainBtn = document.getElementById('play-again-btn');
 
 
 const optionCard = document.querySelectorAll('#options .option-card');
+const checkedOption = document.querySelector('#options input[name="answer"]:checked');
+const firstOptionText = document.querySelector('#options .option-card .option-text');
+const firstOptionRadio = document.querySelector('#options .option-card input[type="radio"]');
+
+
+
+
+async function fetchNextQuestion() {
+    try{
+   const response = await fetch('/api/next')
+   if (!response.ok) {
+    throw new Error(`Http error : ${response.status}`);
+
+   }
+const data = await response.json();
+quoteBox.textContent = `"${data.quote}`;
+authorBox.textContent = `-${data.author}`;
+} 
+
+    catch(error) {
+console.error('Failed to fetch qoute: ',error);
+quoteBox.textContent ='Could not load a qoute right now.';
+authorBox.textContent = '';
+    };
+  
+}
+
