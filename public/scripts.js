@@ -111,5 +111,5 @@ function renderQuestion(q) {
   }
 }
 
-
+fetchNextQuestion();
 
