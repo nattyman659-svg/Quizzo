@@ -99,4 +99,17 @@ function renderQuestion(q) {
       card.classList.remove('correct', 'wrong', 'selected');
     });
   }
+  if (answerMotivation){
+    answerMotivation.textContent = 'Pick an answer';
+  }
+  if (answerShower) {
+    answerShower.textContent = '';
+  }
+
+  if (nextQuestionBtn) {
+    nextQuestionBtn.disabled = true;
+  }
 }
+
+
+
