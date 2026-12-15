@@ -65,3 +65,20 @@ if (quizQuestion) {
   }
 }
 
+function renderQuestion(q) {
+  if (!q) return;
+
+  quizType.textContent = q.type ;
+  difficulty.textContent = q.difficulty;
+
+  if (q.display) {
+    questionDisplay.textContent= q.display;
+    questionDisplay.style.display ='flex';
+
+  }
+  else {
+    questionDisplay.textContent = '';
+    questionDisplay.style.display = 'none' ;
+  }
+  
+}
