@@ -80,5 +80,23 @@ function renderQuestion(q) {
     questionDisplay.textContent = '';
     questionDisplay.style.display = 'none' ;
   }
-  
+
+  if(Array.isArray(q.options)) {
+    optionCards.forEach((card, index) => {
+      const textEl = card.querySelector('optio-text');
+      const radioEl = card.querySelector('input[type="radio"]');
+
+      if (textEl){
+        textEl.textContent = q.options[index] ?? '';
+      }
+
+      if (radioEl) {
+        radioEl.value = index;
+        radioEl.checked = false;
+        radioEl.disabled = false;
+      }
+
+      card.classList.remove('correct', 'wrong', 'selected');
+    });
+  }
 }
