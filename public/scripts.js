@@ -115,18 +115,58 @@ fetchNextQuestion();
 }
 
 function handleAnswer(){
-  const checkOption = document.querySelector('#options input[name="answer"]:checked');
+  const checkedOption = document.querySelector('#options input[name="answer"]:checked');
 
 if (!checkedOption || !activeQuestion) return;
 const selectedIndex = Number(checkedOption.value);
 const isCorrect = selectedIndex === activeQuestion.answer;
 
-for (i=0;i<4;i++){
-  const optionCards = card.query
+  optionCards.forEach((card, index) => {
+    const radioEl = card.querySelector('input[type="radio"]');
+    if (radioEl){
+      radioEl.disabled = true;
+    }
+  if (index === activeQuestion.answer){
+    card.classList.add('Correct');
+  }
+  else if ( index === selectedIndex && !isCorrect) {
+    card.classList.add('Wrong');
+  }
+  });
+  
+  if (isCorrect){
+    score += 10;
+    streak += 1;
+    correctCount += 1;
+    maxStreak = Math.max(maxStreak,streak);
+
+    if (answerMotivation){
+      answerMotivation.textContent = 'Spot On !';
+    }
+    if(answerShower){
+      answerShower.textContent = `Correct: ${activeQuestion.options[activeQuestion.answer]}`;
+    }
+  } else {
+    streak = 0;
+    if (answerMotivation) {
+      answerMotivation.textContent = 'Not Quite !';
+
+    }
+    if (answerShower) {
+      answerShower.textContent = `Answer: ${activeQuestion.options[activeQuestion.answer]}`;
+    }
+  }
+  if (pointsNumber){
+    pointsNumber.textContent = score;
+  }
+  if (streakNumber) {
+    streakNumber.textContent = streak;
+  }
+if (nextQuestionBtn) {
+  nextQuestionBtn.disabled = false;
+}
 }
 
-
-}
 
 
 let score = 0;
