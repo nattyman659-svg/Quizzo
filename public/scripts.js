@@ -32,6 +32,11 @@ const firstOptionRadio = document.querySelector('#options .option-card input[typ
 let questionList = [];
 let currentIndex =0;
 const ROUND_LENGTH = 8;
+let score = 0;
+let streak = 0;
+let maxStreak = 0;
+let correctCount = 0;
+let activeQuestion = null;
 
 
 async function fetchNextQuestion() {
@@ -53,8 +58,7 @@ const totalInRound = Math.min(ROUND_LENGTH, questionList.length);
 if (currentQuestion) currentQuestion.textContent = currentIndex +1;
 if(remainingQuestion) remainingQuestion.textContent + totalInRound;
 renderQuestion(questionList[currentIndex]);
-}
-
+    }
     catch(error) {
 console.error('Failed to fetch qoute: ',error);
 if (quizQuestion) {
@@ -63,6 +67,7 @@ if (quizQuestion) {
   if (answerShower) {
     answerShower.textContent = 'Checkyour JSON path or local server.';
   }
+}
 }
 
 function renderQuestion(q) {
@@ -111,8 +116,6 @@ function renderQuestion(q) {
   }
 }
 
-fetchNextQuestion();
-}
 
 function handleAnswer(){
   const checkedOption = document.querySelector('#options input[name="answer"]:checked');
@@ -167,11 +170,10 @@ if (nextQuestionBtn) {
 }
 }
 
+if (options) {
+  options.addEventListener('change', handleAnswer);
+}
 
+fetchNextQuestion();
 
-let score = 0;
-let streak = 0;
-let maxStreak = 0;
-let correctCount = 0;
-let activeQuestion = null;
 
