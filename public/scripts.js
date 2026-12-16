@@ -112,4 +112,26 @@ function renderQuestion(q) {
 }
 
 fetchNextQuestion();
+}
+
+function handleAnswer(){
+  const checkOption = document.querySelector('#options input[name="answer"]:checked');
+
+if (!checkedOption || !activeQuestion) return;
+const selectedIndex = Number(checkedOption.value);
+const isCorrect = selectedIndex === activeQuestion.answer;
+
+for (i=0;i<4;i++){
+  const optionCards = card.query
+}
+
+
+}
+
+
+let score = 0;
+let streak = 0;
+let maxStreak = 0;
+let correctCount = 0;
+let activeQuestion = null;
 
