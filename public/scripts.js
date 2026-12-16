@@ -172,5 +172,25 @@ function handleAnswer() {
 if (options) {
   options.addEventListener('change', handleAnswer);
 }
+function handleNextQuestion(){
+  const maxQuestions = Math.min(ROUND_LENGTH,questionList.length);
+  currentIndex += 1;
+  if (currentIndex >= maxQuestions)
+  {
+    showSummary(); 
+    return;
+  }
+
+  activeQuestion = questionList[currentIndex];
+  if (currentQuestion){
+    currentQuestion.textContent = currentIndex + 1;
+  }
+
+  renderQuestion(activeQuestion);
+}
+
+if (nextQuestionBtn) {
+  nextQuestionBtn.addEventListener('click', handleNextQuestion);
+}
 
 fetchNextQuestion();
