@@ -20,17 +20,10 @@ const statAccuracy = document.getElementById('stat-accuracy');
 const statStreak = document.getElementById('stat-streak');
 const playAgainBtn = document.getElementById('play-again-btn');
 
-
-const optionCard = document.querySelectorAll('#options .option-card');
-const checkedOption = document.querySelector('#options input[name="answer"]:checked');
-const firstOptionText = document.querySelector('#options .option-card .option-text');
-const firstOptionRadio = document.querySelector('#options .option-card input[type="radio"]');
-
-
-
+const optionCards = document.querySelectorAll('#options .option-card');
 
 let questionList = [];
-let currentIndex =0;
+let currentIndex = 0;
 const ROUND_LENGTH = 8;
 let score = 0;
 let streak = 0;
@@ -38,60 +31,65 @@ let maxStreak = 0;
 let correctCount = 0;
 let activeQuestion = null;
 
-
 async function fetchNextQuestion() {
-    try{
-   const response = await fetch('/api/next')
-   if (!response.ok) {
-    throw new Error(`Http error : ${response.status}`);
-
-   }
-const data = await response.json();
-
-if (!Array(data.questions) || data.questions.length === 0 ){
-    throw new Error('No questions found in JSON data');
-
-}
-questionList = data.questions;
-currentIndex = 0 ;
-const totalInRound = Math.min(ROUND_LENGTH, questionList.length);
-if (currentQuestion) currentQuestion.textContent = currentIndex +1;
-if(remainingQuestion) remainingQuestion.textContent + totalInRound;
-renderQuestion(questionList[currentIndex]);
+  try {
+    const response = await fetch('/api/next');
+    if (!response.ok) {
+      throw new Error(`HTTP error: ${response.status}`);
     }
-    catch(error) {
-console.error('Failed to fetch qoute: ',error);
-if (quizQuestion) {
-    quizQuestion.textContent = 'could not load questions right now.';
+
+    const data = await response.json();
+
+    if (!Array.isArray(data.questions) || data.questions.length === 0) {
+      throw new Error('No questions found in JSON data');
     }
-  if (answerShower) {
-    answerShower.textContent = 'Checkyour JSON path or local server.';
+
+    questionList = data.questions;
+    currentIndex = 0;
+    activeQuestion = questionList[currentIndex];
+
+    const totalInRound = Math.min(ROUND_LENGTH, questionList.length);
+    if (currentQuestion) currentQuestion.textContent = currentIndex + 1;
+    if (remainingQuestion) remainingQuestion.textContent = totalInRound;
+
+    renderQuestion(activeQuestion);
+  } catch (error) {
+    console.error('Failed to fetch questions:', error);
+    if (quizQuestion) {
+      quizQuestion.textContent = 'Could not load questions right now.';
+    }
+    if (answerShower) {
+      answerShower.textContent = 'Check your JSON path or local server.';
+    }
   }
-}
 }
 
 function renderQuestion(q) {
   if (!q) return;
 
-  quizType.textContent = q.type ;
-  difficulty.textContent = q.difficulty;
+  if (quizType) quizType.textContent = q.type ?? '';
+  if (difficulty) difficulty.textContent = q.difficulty ?? '';
 
-  if (q.display) {
-    questionDisplay.textContent= q.display;
-    questionDisplay.style.display ='flex';
-
+  if (questionDisplay) {
+    if (q.display) {
+      questionDisplay.textContent = q.display;
+      questionDisplay.style.display = 'flex';
+    } else {
+      questionDisplay.textContent = '';
+      questionDisplay.style.display = 'none';
+    }
   }
-  else {
-    questionDisplay.textContent = '';
-    questionDisplay.style.display = 'none' ;
+
+  if (quizQuestion) {
+    quizQuestion.textContent = q.question ?? '';
   }
 
-  if(Array.isArray(q.options)) {
+  if (Array.isArray(q.options)) {
     optionCards.forEach((card, index) => {
-      const textEl = card.querySelector('optio-text');
+      const textEl = card.querySelector('.option-text');
       const radioEl = card.querySelector('input[type="radio"]');
 
-      if (textEl){
+      if (textEl) {
         textEl.textContent = q.options[index] ?? '';
       }
 
@@ -104,70 +102,71 @@ function renderQuestion(q) {
       card.classList.remove('correct', 'wrong', 'selected');
     });
   }
-  if (answerMotivation){
+
+  if (answerMotivation) {
     answerMotivation.textContent = 'Pick an answer';
   }
   if (answerShower) {
     answerShower.textContent = '';
   }
-
   if (nextQuestionBtn) {
     nextQuestionBtn.disabled = true;
   }
 }
 
-
-function handleAnswer(){
+function handleAnswer() {
   const checkedOption = document.querySelector('#options input[name="answer"]:checked');
 
-if (!checkedOption || !activeQuestion) return;
-const selectedIndex = Number(checkedOption.value);
-const isCorrect = selectedIndex === activeQuestion.answer;
+  if (!checkedOption || !activeQuestion) return;
+
+  const selectedIndex = Number(checkedOption.value);
+  const isCorrect = selectedIndex === activeQuestion.answer;
 
   optionCards.forEach((card, index) => {
     const radioEl = card.querySelector('input[type="radio"]');
-    if (radioEl){
+    if (radioEl) {
       radioEl.disabled = true;
     }
-  if (index === activeQuestion.answer){
-    card.classList.add('Correct');
-  }
-  else if ( index === selectedIndex && !isCorrect) {
-    card.classList.add('Wrong');
-  }
+
+    if (index === activeQuestion.answer) {
+      card.classList.add('correct');
+    } else if (index === selectedIndex && !isCorrect) {
+      card.classList.add('wrong');
+    }
   });
-  
-  if (isCorrect){
+
+  if (isCorrect) {
     score += 10;
     streak += 1;
     correctCount += 1;
-    maxStreak = Math.max(maxStreak,streak);
+    maxStreak = Math.max(maxStreak, streak);
 
-    if (answerMotivation){
-      answerMotivation.textContent = 'Spot On !';
+    if (answerMotivation) {
+      answerMotivation.textContent = 'Spot On!';
     }
-    if(answerShower){
+    if (answerShower) {
       answerShower.textContent = `Correct: ${activeQuestion.options[activeQuestion.answer]}`;
     }
   } else {
     streak = 0;
-    if (answerMotivation) {
-      answerMotivation.textContent = 'Not Quite !';
 
+    if (answerMotivation) {
+      answerMotivation.textContent = 'Not Quite!';
     }
     if (answerShower) {
       answerShower.textContent = `Answer: ${activeQuestion.options[activeQuestion.answer]}`;
     }
   }
-  if (pointsNumber){
+
+  if (pointsNumber) {
     pointsNumber.textContent = score;
   }
   if (streakNumber) {
     streakNumber.textContent = streak;
   }
-if (nextQuestionBtn) {
-  nextQuestionBtn.disabled = false;
-}
+  if (nextQuestionBtn) {
+    nextQuestionBtn.disabled = false;
+  }
 }
 
 if (options) {
@@ -175,5 +174,3 @@ if (options) {
 }
 
 fetchNextQuestion();
-
-
