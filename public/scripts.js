@@ -220,7 +220,14 @@ if (statusDisplay)  statusDisplay.textContent = headline;
 if (statusDetail) statusDetail.textContent = detail;
 
 
-if 
+if (statScore) statScore.textContent = score ;
+if (statAccuracy) statAccuracy.textContent = `${accuracy}`;
+if (statStreak) statStreak.textContent = maxStreak;
+
+if (quizCard) quizCard.display.style = 'none';
+if (statusCard) 
+
+
 
 }
 
