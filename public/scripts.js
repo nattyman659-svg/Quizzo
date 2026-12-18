@@ -193,4 +193,35 @@ if (nextQuestionBtn) {
   nextQuestionBtn.addEventListener('click', handleNextQuestion);
 }
 
+function showSummary(){
+const totalPlayed = Math.min(ROUND_LENGTH, questionList.length);
+const accuracy = totalPlayed > 0 ? Math.round((correctCount / totalPlayed) * 100): 0 ;
+
+let rankTitle = "Rookie";
+let headline = "Warm Up Completed";
+let detail = "Solid Start But Could be more. Try again."
+
+if (accuracy>= 85){
+  rankTitle = 'Grand Master';
+  headline = 'Legend for a reason';
+  detail = 'You completely nailed it. You are a legend.';
+} else if (accuracy>= 65){
+  rankTitle = 'Master';
+  headline = 'Sharp Mind';
+  detail = 'You read the board like you wrote the question bank.';
+} else if (accuracy>= 45){
+  rankTitle = 'Heroic';
+  headline = 'Strong Round';
+  detail = 'Good instincts—tighten up the misses for a top rank.';
+}
+
+if (rank) rank.textContent = rankTitle;
+if (statusDisplay)  statusDisplay.textContent = headline;
+if (statusDetail) statusDetail.textContent = detail;
+
+
+if 
+
+}
+
 fetchNextQuestion();
