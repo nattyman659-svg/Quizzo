@@ -39,6 +39,7 @@ async function fetchNextQuestion() {
     }
 
     const data = await response.json();
+    console.log('API payload:', data);
 
     if (!Array.isArray(data.questions) || data.questions.length === 0) {
       throw new Error('No questions found in JSON data');
