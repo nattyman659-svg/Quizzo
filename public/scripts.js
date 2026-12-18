@@ -225,10 +225,9 @@ if (statAccuracy) statAccuracy.textContent = `${accuracy}`;
 if (statStreak) statStreak.textContent = maxStreak;
 
 if (quizCard) quizCard.display.style = 'none';
-if (statusCard) 
-
-
-
+if (statusCard) statusCard.display.style = ' flex'; 
 }
+
+
 
 fetchNextQuestion();
