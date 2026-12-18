@@ -221,11 +221,34 @@ if (statusDetail) statusDetail.textContent = detail;
 
 
 if (statScore) statScore.textContent = score ;
-if (statAccuracy) statAccuracy.textContent = `${accuracy}`;
+if (statAccuracy) statAccuracy.textContent = `${accuracy}%`;
 if (statStreak) statStreak.textContent = maxStreak;
 
-if (quizCard) quizCard.display.style = 'none';
-if (statusCard) statusCard.display.style = ' flex'; 
+if (quizCard) quizCard.style.display = 'none';
+if (statusCard) statusCard.style.display = ' flex'; 
+}
+
+function resetGame(){
+
+currentIndex = 0;
+score = 0;
+streak = 0;
+maxStreak = 0;
+correctCount = 0;
+activeQuestion = null;
+
+if (pointsNumber) pointsNumber.textContent = 0 ;
+if (streakNumber) streakNumber.textContent = 0 ;
+
+if (statusCard) statusCard.style.display = 'none';
+if (quizCard) quizCard.style.display = 'flex';
+
+fetchNextQuestion();
+}
+
+if (playAgainBtn) {
+  playAgainBtn.addEventListener('click', resetGame);
+
 }
 
 
