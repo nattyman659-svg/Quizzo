@@ -83,6 +83,26 @@ app.get('/api/next', (req, res) => {
     res.status(500).json({ error: 'Failed to load questions', questions: [] });
   }
 });
+app.post('/api/answer', (req, res) => {
+  const { id, choice } = req.body || {};
+  const { questions, messages } = loadQuestionBank();
+  const q = questions.find((item) => item.id === id);
+
+  if (!q) {
+    return res.status(404).json({ error: 'Question not found' });
+  }
+
+  const correctAnswer = q.options[q.answer];
+  const isCorrect = choice === correctAnswer;
+  const pool = isCorrect ? messages.praise : messages.roast;
+  const message = pool[Math.floor(Math.random() * pool.length)];
+
+  res.json({
+    correct: isCorrect,
+    correctAnswer,
+    message
+  });
+});
 
 
 app.listen(PORT, () => {
