@@ -69,6 +69,20 @@ function shuffleCopy(list) {
   }
   return copy;
 }
+app.get('/api/next', (req, res) => {
+  try {
+    const { questions } = loadQuestionBank();
+    if (questions.length === 0) {
+      return res.status(404).json({ error: 'No questions available', questions: [] });
+    }
+
+    const roundQuestions = shuffleCopy(questions).slice(0, 8);
+    res.json({ questions: roundQuestions });
+  } catch (error) {
+    console.error('Failed to load question bank:', error);
+    res.status(500).json({ error: 'Failed to load questions', questions: [] });
+  }
+});
 
 
 app.listen(PORT, () => {
