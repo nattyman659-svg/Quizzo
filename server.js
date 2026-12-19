@@ -46,6 +46,21 @@ function normalizeQuestion(q) {
     answer: answerIndex
   };
 }
+function loadQuestionBank() {
+  const primary = readJsonBank('questions.json');
+  const extra = readJsonBank('questions_extra.json');
+
+  const merged = [...primary.questions, ...extra.questions]
+    .filter((q) => q && Array.isArray(q.options) && q.options.length > 0)
+    .map(normalizeQuestion);
+
+  const messages = {
+    praise: primary.messages?.praise || extra.messages?.praise || ['Spot On!'],
+    roast: primary.messages?.roast || extra.messages?.roast || ['Not Quite!']
+  };
+
+  return { questions: merged, messages };
+}
 
 
 
