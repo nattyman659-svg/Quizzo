@@ -36,6 +36,16 @@ function normalizeQuestion(q) {
     const found = options.indexOf(q.answer);
     answerIndex = found >= 0 ? found : 0;
   }
+  return {
+    id: q.id,
+    type: q.type || 'line',
+    difficulty: q.difficulty || 'medium',
+    display: q.display || '',
+    question: q.question || '',
+    options,
+    answer: answerIndex
+  };
+}
 
 
 
