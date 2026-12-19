@@ -26,6 +26,17 @@ const raw = fs.readFileSync(filePath, 'utf8');
   };
 }
 
+function normalizeQuestion(q) {
+  const options = Array.isArray(q.options) ? [...q.options] : [];
+  let answerIndex = 0;
+
+  if (typeof q.answer === 'number' && q.answer >= 0 && q.answer < options.length) {
+    answerIndex = q.answer;
+  } else if (typeof q.answer === 'string') {
+    const found = options.indexOf(q.answer);
+    answerIndex = found >= 0 ? found : 0;
+  }
+
 
 
 app.listen(PORT, () => {
