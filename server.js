@@ -13,6 +13,18 @@ function readJsonBank(fileName) {
   if (!fs.existsSync(filePath)) {
     return { questions: [], messages: null };
   }
+const raw = fs.readFileSync(filePath, 'utf8');
+  const parsed = JSON.parse(raw);
+
+  if (Array.isArray(parsed)) {
+    return { questions: parsed, messages: null };
+  }
+
+  return {
+    questions: Array.isArray(parsed.questions) ? parsed.questions : [],
+    messages: parsed.messages || null
+  };
+}
 
 
 
